@@ -1,0 +1,17 @@
+{
+  "title": "Exact optima expose irreproducible results in distribution network reconfiguration: code and data",
+  "upload_type": "software",
+  "description": "Code and data for the paper 'Exact optima expose irreproducible results in distribution network reconfiguration'. Includes the backward/forward sweep power flow and radiality checker, exhaustive enumeration of all radial layouts of the 16-, 33- and 69-bus feeders, the reproducibility audit of 28 published results, the equal-budget benchmark of eight optimisers with all raw run records, the MISOCP model, statistics and figure scripts.",
+  "creators": [
+    {"name": "Sundaravadivel, P.", "affiliation": "Saveetha Engineering College, Chennai, India"},
+    {"name": "Supriya, S.", "affiliation": "Saveetha Engineering College, Chennai, India"},
+    {"name": "Augustian Isaac, R.", "affiliation": "Saveetha Engineering College, Chennai, India", "orcid": "0009-0004-6479-6885"},
+    {"name": "Rajalakshmi, K.", "affiliation": "Easwari Engineering College, Chennai, India", "orcid": "0009-0009-9574-5737"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["distribution network reconfiguration", "reproducibility", "exact optimum", "metaheuristic benchmarking", "radiality", "power loss minimisation"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24359777", "relation": "references", "scheme": "doi"}
+  ]
+}

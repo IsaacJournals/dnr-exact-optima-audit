@@ -1,0 +1,351 @@
+[
+ {
+  "source": "Rajalakshmi et al. 2026 (IGTOA)",
+  "feeder": "33",
+  "open": "7 14 28 32 37",
+  "radial": false,
+  "closed_loops": 1,
+  "islanded_buses": [
+   [
+    29,
+    30,
+    31,
+    32
+   ]
+  ],
+  "loops_without_open": [],
+  "recomputed": NaN,
+  "rank_pct": null,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "Rajalakshmi et al. 2026 (IGTOA)",
+  "feeder": "69",
+  "open": "13 43 56 61 69",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 124.44,
+  "rank_pct": 3.13,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "AJOL NJTD",
+  "feeder": "33",
+  "open": "7 9 14 32 37",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 139.55,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 1
+ },
+ {
+  "source": "AJOL NJTD",
+  "feeder": "69",
+  "open": "10 14 58 63 70",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 105.99,
+  "rank_pct": 0.05,
+  "layouts_below_reported": 156
+ },
+ {
+  "source": "IJATEE 2021",
+  "feeder": "33",
+  "open": "7 9 14 32 37",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 139.55,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "ASTESJ case 1",
+  "feeder": "33",
+  "open": "7 9 14 16 27",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 154.25,
+  "rank_pct": 1.06,
+  "layouts_below_reported": 470
+ },
+ {
+  "source": "ASTESJ case 2",
+  "feeder": "33",
+  "open": "7 9 14 16 28",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 150.2,
+  "rank_pct": 0.46,
+  "layouts_below_reported": 206
+ },
+ {
+  "source": "ASTESJ case 4",
+  "feeder": "33",
+  "open": "7 9 14 17 28",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 146.29,
+  "rank_pct": 0.15,
+  "layouts_below_reported": 66
+ },
+ {
+  "source": "ASTESJ case 1",
+  "feeder": "69",
+  "open": "14 18 56 64 69",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 119.64,
+  "rank_pct": 1.43,
+  "layouts_below_reported": 5522
+ },
+ {
+  "source": "ASTESJ case 2",
+  "feeder": "69",
+  "open": "15 42 57 64 71",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 129.7,
+  "rank_pct": 5.99,
+  "layouts_below_reported": 5522
+ },
+ {
+  "source": "ASTESJ case 3",
+  "feeder": "69",
+  "open": "13 18 58 63 69",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 106.75,
+  "rank_pct": 0.08,
+  "layouts_below_reported": 335
+ },
+ {
+  "source": "ASTESJ case 4",
+  "feeder": "69",
+  "open": "13 20 57 63 69",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 106.7,
+  "rank_pct": 0.08,
+  "layouts_below_reported": 311
+ },
+ {
+  "source": "DergiPark",
+  "feeder": "33",
+  "open": "14 33 35 36 37",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 196.42,
+  "rank_pct": 15.92,
+  "layouts_below_reported": 56
+ },
+ {
+  "source": "DergiPark",
+  "feeder": "69",
+  "open": "14 69 70 72 73",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 201.32,
+  "rank_pct": 30.4,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "IJPEDS 2025 SSA",
+  "feeder": "33",
+  "open": "28 11 32 14 7",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 141.63,
+  "rank_pct": 0.01,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "IJPEDS 2025 WOA",
+  "feeder": "33",
+  "open": "28 14 33 32 9",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 144.58,
+  "rank_pct": 0.07,
+  "layouts_below_reported": 1
+ },
+ {
+  "source": "IJPEDS 2025 SSA",
+  "feeder": "69",
+  "open": "7 60 16 10 12",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 449.12,
+  "rank_pct": 63.85,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "IJPEDS 2025 WOA",
+  "feeder": "69",
+  "open": "62 18 54 12 69",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 104.78,
+  "rank_pct": 0.04,
+  "layouts_below_reported": 128
+ },
+ {
+  "source": "IJPEDS 2025 table: BPSO",
+  "feeder": "33",
+  "open": "7 10 28 14 32",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 140.71,
+  "rank_pct": 0.01,
+  "layouts_below_reported": 3
+ },
+ {
+  "source": "IJPEDS 2025 table: GSA",
+  "feeder": "33",
+  "open": "7 14 28 9 32",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 139.98,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "IJPEDS 2025 table: FA",
+  "feeder": "33",
+  "open": "7 14 9 32 28",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 139.98,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 2
+ },
+ {
+  "source": "IJPEDS 2025 table: ACO",
+  "feeder": "33",
+  "open": "7 9 13 14 32",
+  "radial": false,
+  "closed_loops": 1,
+  "islanded_buses": [
+   [
+    14
+   ]
+  ],
+  "loops_without_open": [
+   5
+  ],
+  "recomputed": NaN,
+  "rank_pct": null,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "IJPEDS 2025 table: BTLBO",
+  "feeder": "69",
+  "open": "12 60 15 6 10",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 458.59,
+  "rank_pct": 65.39,
+  "layouts_below_reported": 96107
+ },
+ {
+  "source": "IJPEDS 2025 table: GWO",
+  "feeder": "69",
+  "open": "58 12 61 69 70",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 99.82,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 12
+ },
+ {
+  "source": "IJPEDS 2025 table: WOA",
+  "feeder": "69",
+  "open": "12 13 55 61 69",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 99.95,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 12
+ },
+ {
+  "source": "IJECE 2020 RRA",
+  "feeder": "69",
+  "open": "69 70 14 57 61",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 99.62,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 0
+ },
+ {
+  "source": "IJECE 2020 table: HAS",
+  "feeder": "69",
+  "open": "69 70 14 56 61",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 99.62,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 160
+ },
+ {
+  "source": "BJESR 2024 WO",
+  "feeder": "33",
+  "open": "7 9 14 32 37",
+  "radial": true,
+  "closed_loops": 0,
+  "islanded_buses": [],
+  "loops_without_open": [],
+  "recomputed": 139.55,
+  "rank_pct": 0.0,
+  "layouts_below_reported": 0
+ }
+]

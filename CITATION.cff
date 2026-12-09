@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Exact optima expose irreproducible results in distribution network reconfiguration: code and data"
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
+authors:
+  - family-names: Sundaravadivel
+    given-names: P.
+    affiliation: "Saveetha Engineering College, Chennai, India"
+  - family-names: Supriya
+    given-names: S.
+    affiliation: "Saveetha Engineering College, Chennai, India"
+  - family-names: Augustian Isaac
+    given-names: R.
+    affiliation: "Department of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India"
+    orcid: "https://orcid.org/0009-0004-6479-6885"
+  - family-names: Rajalakshmi
+    given-names: K.
+    affiliation: "Department of Electrical and Electronics Engineering, Easwari Engineering College, Chennai, India"
+    orcid: "https://orcid.org/0009-0009-9574-5737"
+keywords:
+  - distribution network reconfiguration
+  - reproducibility
+  - exact optimum
+  - metaheuristic benchmarking
+  - radiality

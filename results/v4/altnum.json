@@ -1,0 +1,167 @@
+[
+ {
+  "src": "Rajalakshmi et al. 2026 (IGTOA)",
+  "f": "33",
+  "open": [
+   7,
+   14,
+   28,
+   32,
+   37
+  ],
+  "rep": 131.43,
+  "verdict": "NON-RADIAL",
+  "n_alt": 121,
+  "n_radial": 48,
+  "matches": [],
+  "pm1": {
+   "+1 (0-based source)": null,
+   "-1": "NR"
+  }
+ },
+ {
+  "src": "ASTESJ case 2",
+  "f": "69",
+  "open": [
+   15,
+   42,
+   57,
+   64,
+   71
+  ],
+  "rep": 119.6465,
+  "verdict": "MISMATCH",
+  "n_alt": 121,
+  "n_radial": 48,
+  "matches": [
+   [
+    "-1",
+    121.3
+   ]
+  ],
+  "pm1": {
+   "+1 (0-based source)": "NR",
+   "-1": 121.3
+  }
+ },
+ {
+  "src": "DergiPark",
+  "f": "33",
+  "open": [
+   14,
+   33,
+   35,
+   36,
+   37
+  ],
+  "rep": 145.96,
+  "verdict": "MISMATCH",
+  "n_alt": 121,
+  "n_radial": 47,
+  "matches": [],
+  "pm1": {
+   "+1 (0-based source)": null,
+   "-1": "NR"
+  }
+ },
+ {
+  "src": "DergiPark",
+  "f": "69",
+  "open": [
+   14,
+   69,
+   70,
+   72,
+   73
+  ],
+  "rep": 99.594,
+  "verdict": "MISMATCH",
+  "n_alt": 121,
+  "n_radial": 71,
+  "matches": [],
+  "pm1": {
+   "+1 (0-based source)": null,
+   "-1": "NR"
+  }
+ },
+ {
+  "src": "IJPEDS 2025 WOA",
+  "f": "33",
+  "open": [
+   28,
+   14,
+   33,
+   32,
+   9
+  ],
+  "rep": 139.56,
+  "verdict": "MISMATCH",
+  "n_alt": 121,
+  "n_radial": 23,
+  "matches": [],
+  "pm1": {
+   "+1 (0-based source)": "NR",
+   "-1": "NR"
+  }
+ },
+ {
+  "src": "IJPEDS 2025 table: ACO",
+  "f": "33",
+  "open": [
+   7,
+   9,
+   13,
+   14,
+   32
+  ],
+  "rep": 139.5,
+  "verdict": "NON-RADIAL",
+  "n_alt": 121,
+  "n_radial": 0,
+  "matches": [],
+  "pm1": {
+   "+1 (0-based source)": "NR",
+   "-1": "NR"
+  }
+ },
+ {
+  "src": "IJPEDS 2025 table: BTLBO",
+  "f": "69",
+  "open": [
+   12,
+   60,
+   15,
+   6,
+   10
+  ],
+  "rep": 154.326,
+  "verdict": "MISMATCH",
+  "n_alt": 121,
+  "n_radial": 120,
+  "matches": [],
+  "pm1": {
+   "+1 (0-based source)": "NR",
+   "-1": 398.22
+  }
+ },
+ {
+  "src": "IJECE 2020 table: HAS",
+  "f": "69",
+  "open": [
+   69,
+   70,
+   14,
+   56,
+   61
+  ],
+  "rep": 105.19,
+  "verdict": "MISMATCH",
+  "n_alt": 121,
+  "n_radial": 23,
+  "matches": [],
+  "pm1": {
+   "+1 (0-based source)": "NR",
+   "-1": "NR"
+  }
+ }
+]

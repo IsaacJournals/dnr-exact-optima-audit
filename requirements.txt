@@ -1,0 +1,8 @@
+python>=3.11
+numpy==2.4.6
+scipy==1.18.1
+pandas==2.3.3
+networkx==3.7
+pandapower==3.5.6
+pyscipopt==6.3.0   # bundles the SCIP 10 solver (open source); only needed for the 118-bus MISOCP
+matplotlib==3.11.2

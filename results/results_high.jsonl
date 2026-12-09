@@ -1,0 +1,720 @@
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 0, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 187, "invalid": 36, "first_hit": 153, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 187, "invalid": 28, "first_hit": 187, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 36, "first_hit": 125, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 181, "invalid": 27, "first_hit": 69, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 190, "invalid": 27, "first_hit": 136, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 187, "invalid": 36, "first_hit": 18, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 188, "invalid": 31, "first_hit": 215, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 21, "first_hit": 192, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 8, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 186, "invalid": 23, "first_hit": 102, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 186, "invalid": 29, "first_hit": 114, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 187, "invalid": 24, "first_hit": 29, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 11, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 191, "invalid": 36, "first_hit": 166, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 188, "invalid": 35, "first_hit": 124, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 12, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 190, "invalid": 24, "first_hit": 70, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 190, "invalid": 26, "first_hit": 69, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 185, "invalid": 26, "first_hit": 86, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 184, "invalid": 37, "first_hit": 123, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 189, "invalid": 28, "first_hit": 103, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 18, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 194, "invalid": 33, "first_hit": 147, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 184, "invalid": 30, "first_hit": 1, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 21, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 184, "invalid": 20, "first_hit": 47, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 22, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 189, "invalid": 26, "first_hit": 72, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 19, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 190, "invalid": 34, "first_hit": 126, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 188, "invalid": 25, "first_hit": 34, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 25, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 191, "invalid": 29, "first_hit": 52, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 24, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 190, "invalid": 29, "first_hit": 162, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 183, "invalid": 20, "first_hit": 123, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 27, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 191, "invalid": 30, "first_hit": 49, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 0, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 58, "invalid": 6, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 28, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 186, "invalid": 31, "first_hit": 131, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 107, "invalid": 24, "first_hit": 462, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 70, "invalid": 6, "first_hit": 67, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 59, "invalid": 6, "first_hit": 18, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GA", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 188, "invalid": 19, "first_hit": 128, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 102, "invalid": 36, "first_hit": 361, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 105, "invalid": 9, "first_hit": 184, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 62, "invalid": 8, "first_hit": 29, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 61, "invalid": 7, "first_hit": 47, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 92, "invalid": 11, "first_hit": 155, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 8, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 81, "invalid": 9, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 73, "invalid": 3, "first_hit": 33, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 12, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 63, "invalid": 9, "first_hit": 62, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 81, "invalid": 8, "first_hit": 459, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 99, "invalid": 15, "first_hit": 298, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 11, "best": 293.7132469882215, "open": [4, 7, 8], "evals": 1500, "unique": 95, "invalid": 32, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 63, "invalid": 3, "first_hit": 212, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 69, "invalid": 6, "first_hit": 67, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 81, "invalid": 6, "first_hit": 58, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 57, "invalid": 4, "first_hit": 1, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 19, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 69, "invalid": 1, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 18, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 94, "invalid": 16, "first_hit": 165, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 21, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 47, "invalid": 1, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 22, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 57, "invalid": 2, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 24, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 50, "invalid": 1, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 84, "invalid": 6, "first_hit": 42, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 25, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 54, "invalid": 2, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 27, "best": 306.04389588414256, "open": [4, 8, 15], "evals": 1500, "unique": 49, "invalid": 2, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 28, "best": 293.7132469882215, "open": [4, 7, 8], "evals": 1500, "unique": 89, "invalid": 51, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 61, "invalid": 5, "first_hit": 172, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "PSO", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 104, "invalid": 20, "first_hit": 539, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 0, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 148, "invalid": 13, "first_hit": 49, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 147, "invalid": 21, "first_hit": 42, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 124, "invalid": 16, "first_hit": 127, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 152, "invalid": 34, "first_hit": 63, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 144, "invalid": 14, "first_hit": 18, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 150, "invalid": 24, "first_hit": 292, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 165, "invalid": 23, "first_hit": 121, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 148, "invalid": 19, "first_hit": 193, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 8, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 160, "invalid": 20, "first_hit": 106, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 129, "invalid": 18, "first_hit": 185, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 140, "invalid": 22, "first_hit": 29, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 11, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 146, "invalid": 12, "first_hit": 75, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 12, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 157, "invalid": 22, "first_hit": 116, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 166, "invalid": 31, "first_hit": 300, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 165, "invalid": 42, "first_hit": 280, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 172, "invalid": 27, "first_hit": 356, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 140, "invalid": 15, "first_hit": 85, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 144, "invalid": 19, "first_hit": 125, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 19, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 132, "invalid": 20, "first_hit": 35, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 18, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 152, "invalid": 25, "first_hit": 271, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 115, "invalid": 17, "first_hit": 1, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 21, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 173, "invalid": 20, "first_hit": 270, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 22, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 123, "invalid": 11, "first_hit": 71, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 24, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 142, "invalid": 20, "first_hit": 140, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 164, "invalid": 22, "first_hit": 185, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 154, "invalid": 24, "first_hit": 84, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 27, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 151, "invalid": 25, "first_hit": 256, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 25, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 160, "invalid": 19, "first_hit": 338, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 28, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 144, "invalid": 16, "first_hit": 54, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "DE", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 133, "invalid": 17, "first_hit": 80, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 173, "invalid": 31, "first_hit": 187, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 153, "invalid": 30, "first_hit": 369, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 0, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 159, "invalid": 26, "first_hit": 245, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 149, "invalid": 28, "first_hit": 92, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 142, "invalid": 21, "first_hit": 18, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 170, "invalid": 25, "first_hit": 145, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 159, "invalid": 21, "first_hit": 93, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 162, "invalid": 30, "first_hit": 100, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 8, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 26, "first_hit": 515, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 190, "invalid": 27, "first_hit": 29, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 152, "invalid": 17, "first_hit": 57, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 11, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 176, "invalid": 38, "first_hit": 405, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 12, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 151, "invalid": 36, "first_hit": 106, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 177, "invalid": 38, "first_hit": 81, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 161, "invalid": 20, "first_hit": 40, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 28, "first_hit": 278, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 18, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 176, "invalid": 31, "first_hit": 169, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 166, "invalid": 19, "first_hit": 238, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 168, "invalid": 38, "first_hit": 120, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 19, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 171, "invalid": 23, "first_hit": 246, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 170, "invalid": 40, "first_hit": 1, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 21, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 161, "invalid": 10, "first_hit": 218, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 22, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 24, "first_hit": 206, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 173, "invalid": 27, "first_hit": 98, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 27, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 165, "invalid": 18, "first_hit": 138, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 25, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 139, "invalid": 25, "first_hit": 57, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 163, "invalid": 32, "first_hit": 110, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 24, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 165, "invalid": 25, "first_hit": 132, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 0, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 115, "invalid": 24, "first_hit": 144, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 121, "invalid": 15, "first_hit": 245, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 114, "invalid": 24, "first_hit": 123, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 127, "invalid": 22, "first_hit": 258, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 101, "invalid": 31, "first_hit": 18, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 120, "invalid": 15, "first_hit": 147, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 125, "invalid": 13, "first_hit": 199, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 28, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 170, "invalid": 29, "first_hit": 306, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "SHADE", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 155, "invalid": 22, "first_hit": 211, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 131, "invalid": 34, "first_hit": 158, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 111, "invalid": 19, "first_hit": 29, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 8, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 142, "invalid": 21, "first_hit": 160, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 102, "invalid": 20, "first_hit": 39, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 11, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 108, "invalid": 27, "first_hit": 161, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 113, "invalid": 22, "first_hit": 83, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 128, "invalid": 20, "first_hit": 156, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 106, "invalid": 28, "first_hit": 98, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 12, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 118, "invalid": 30, "first_hit": 39, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 111, "invalid": 21, "first_hit": 31, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 116, "invalid": 22, "first_hit": 165, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 18, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 109, "invalid": 20, "first_hit": 132, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 19, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 109, "invalid": 17, "first_hit": 46, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 105, "invalid": 33, "first_hit": 1, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 21, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 123, "invalid": 18, "first_hit": 278, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 22, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 128, "invalid": 25, "first_hit": 141, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 123, "invalid": 24, "first_hit": 193, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 24, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 129, "invalid": 11, "first_hit": 772, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 25, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 122, "invalid": 15, "first_hit": 130, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 122, "invalid": 13, "first_hit": 75, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 27, "best": 293.7132469882215, "open": [4, 7, 8], "evals": 1500, "unique": 102, "invalid": 42, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 123, "invalid": 18, "first_hit": 45, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GWO", "seed": 28, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 127, "invalid": 22, "first_hit": 162, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 181, "invalid": 93, "first_hit": 542, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 0, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 187, "invalid": 115, "first_hit": 319, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 168, "invalid": 109, "first_hit": 85, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 181, "invalid": 137, "first_hit": 1158, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 87, "first_hit": 313, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 74, "first_hit": 18, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 185, "invalid": 80, "first_hit": 295, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 165, "invalid": 94, "first_hit": 84, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 8, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 182, "invalid": 101, "first_hit": 77, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 168, "invalid": 58, "first_hit": 29, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 189, "invalid": 104, "first_hit": 323, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 11, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 189, "invalid": 93, "first_hit": 166, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 12, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 164, "invalid": 98, "first_hit": 75, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 101, "first_hit": 62, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 158, "invalid": 97, "first_hit": 844, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 183, "invalid": 82, "first_hit": 244, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 192, "invalid": 100, "first_hit": 542, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 179, "invalid": 93, "first_hit": 305, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 19, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 177, "invalid": 83, "first_hit": 219, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 18, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 164, "invalid": 95, "first_hit": 1071, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 21, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 179, "invalid": 101, "first_hit": 53, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 190, "invalid": 80, "first_hit": 1, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 22, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 185, "invalid": 81, "first_hit": 95, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 24, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 183, "invalid": 81, "first_hit": 216, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 73, "first_hit": 257, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 177, "invalid": 67, "first_hit": 57, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 25, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 84, "first_hit": 60, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 27, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 183, "invalid": 91, "first_hit": 47, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 81, "first_hit": 375, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "GTO", "seed": 28, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 144, "first_hit": 550, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 0, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 98, "first_hit": 155, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 168, "invalid": 95, "first_hit": 60, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 83, "first_hit": 51, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 172, "invalid": 95, "first_hit": 34, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 165, "invalid": 122, "first_hit": 924, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 141, "invalid": 69, "first_hit": 192, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 155, "invalid": 78, "first_hit": 227, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 8, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 123, "first_hit": 254, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 163, "invalid": 74, "first_hit": 158, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 61, "first_hit": 176, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 11, "best": 293.7132469882215, "open": [4, 7, 8], "evals": 1500, "unique": 119, "invalid": 97, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 83, "first_hit": 472, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 12, "best": 293.7132469882215, "open": [4, 7, 8], "evals": 1500, "unique": 133, "invalid": 89, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 170, "invalid": 103, "first_hit": 340, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 81, "first_hit": 7, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 167, "invalid": 75, "first_hit": 551, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 77, "first_hit": 262, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 182, "invalid": 93, "first_hit": 248, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 19, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 166, "invalid": 139, "first_hit": 976, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 18, "best": 301.78447026449163, "open": [8, 15, 16], "evals": 1500, "unique": 147, "invalid": 107, "first_hit": null, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 155, "invalid": 80, "first_hit": 27, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 21, "best": 293.7132469882215, "open": [4, 7, 8], "evals": 1500, "unique": 168, "invalid": 146, "first_hit": null, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 22, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 179, "invalid": 89, "first_hit": 266, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 24, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 181, "invalid": 100, "first_hit": 102, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 162, "invalid": 81, "first_hit": 151, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 25, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 102, "first_hit": 425, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 172, "invalid": 117, "first_hit": 1469, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 27, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 180, "invalid": 97, "first_hit": 196, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 1, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 164, "invalid": 15, "first_hit": 18, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 0, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 26, "first_hit": 15, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 28, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 173, "invalid": 96, "first_hit": 239, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "IGTOA", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 120, "first_hit": 87, "sec": 0.1}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 2, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 17, "first_hit": 15, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 3, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 181, "invalid": 17, "first_hit": 21, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 4, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 33, "first_hit": 8, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 5, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 170, "invalid": 24, "first_hit": 36, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 6, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 164, "invalid": 26, "first_hit": 17, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 7, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 174, "invalid": 20, "first_hit": 19, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 8, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 166, "invalid": 24, "first_hit": 19, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 9, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 166, "invalid": 17, "first_hit": 23, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 10, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 170, "invalid": 19, "first_hit": 46, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 11, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 164, "invalid": 26, "first_hit": 16, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 12, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 163, "invalid": 21, "first_hit": 13, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 14, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 161, "invalid": 33, "first_hit": 31, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 13, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 172, "invalid": 20, "first_hit": 14, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 15, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 159, "invalid": 21, "first_hit": 11, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 16, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 168, "invalid": 23, "first_hit": 25, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 17, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 174, "invalid": 24, "first_hit": 37, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 19, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 49, "first_hit": 33, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 18, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 27, "first_hit": 30, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 20, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 171, "invalid": 24, "first_hit": 1, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 21, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 174, "invalid": 36, "first_hit": 15, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 22, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 194, "invalid": 44, "first_hit": 25, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 23, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 164, "invalid": 11, "first_hit": 8, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 24, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 163, "invalid": 37, "first_hit": 35, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 25, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 157, "invalid": 28, "first_hit": 21, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 26, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 175, "invalid": 31, "first_hit": 37, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 27, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 169, "invalid": 15, "first_hit": 24, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 28, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 178, "invalid": 22, "first_hit": 15, "sec": 0.0}
+{"budget": 1500, "feeder": "16", "alg": "LLS", "seed": 29, "best": 285.72229848815306, "open": [7, 8, 16], "evals": 1500, "unique": 172, "invalid": 19, "first_hit": 18, "sec": 0.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 0, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3444, "invalid": 1667, "first_hit": 1222, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 1, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3365, "invalid": 1753, "first_hit": 755, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 2, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3550, "invalid": 1795, "first_hit": 1360, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 3, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3334, "invalid": 1678, "first_hit": 2560, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 6, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3288, "invalid": 1601, "first_hit": 1034, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 4, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3471, "invalid": 1684, "first_hit": 2458, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 5, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3415, "invalid": 1601, "first_hit": 1820, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 7, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3436, "invalid": 1715, "first_hit": 836, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 9, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3227, "invalid": 1535, "first_hit": 1780, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 10, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3336, "invalid": 1606, "first_hit": 1122, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 8, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3262, "invalid": 1738, "first_hit": 2368, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 11, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3563, "invalid": 1672, "first_hit": 1917, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 12, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3423, "invalid": 1511, "first_hit": 3136, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 14, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3400, "invalid": 1651, "first_hit": 2240, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 13, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3467, "invalid": 1560, "first_hit": 1772, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 15, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3357, "invalid": 1690, "first_hit": 1006, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 16, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3512, "invalid": 1629, "first_hit": 1937, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 17, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3540, "invalid": 1729, "first_hit": 2048, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 18, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3537, "invalid": 1785, "first_hit": 1726, "sec": 1.2}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 19, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3453, "invalid": 1630, "first_hit": 1346, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 21, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2981, "invalid": 1608, "first_hit": 605, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 20, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3445, "invalid": 1622, "first_hit": 2600, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 23, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3333, "invalid": 1764, "first_hit": 1225, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 22, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3277, "invalid": 1709, "first_hit": 995, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 24, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3248, "invalid": 1586, "first_hit": 642, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 25, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3278, "invalid": 1769, "first_hit": 834, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 26, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3377, "invalid": 1577, "first_hit": 865, "sec": 0.9}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 27, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3347, "invalid": 1569, "first_hit": 1997, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 0, "best": 147.6434154701608, "open": [7, 11, 17, 28, 34], "evals": 5000, "unique": 580, "invalid": 951, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 2, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 609, "invalid": 315, "first_hit": 552, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 1, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 702, "invalid": 364, "first_hit": 563, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 3, "best": 141.91641377720427, "open": [7, 9, 14, 28, 36], "evals": 5000, "unique": 420, "invalid": 308, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 28, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3280, "invalid": 1591, "first_hit": 1076, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 5, "best": 142.75887935318383, "open": [7, 11, 32, 34, 37], "evals": 5000, "unique": 282, "invalid": 195, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 4, "best": 149.91614541236487, "open": [6, 8, 9, 17, 37], "evals": 5000, "unique": 730, "invalid": 1094, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 6, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 283, "invalid": 65, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 7, "best": 141.91641377720427, "open": [7, 9, 14, 28, 36], "evals": 5000, "unique": 599, "invalid": 332, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 9, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 493, "invalid": 209, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 8, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 638, "invalid": 459, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 10, "best": 141.91641377720427, "open": [7, 9, 14, 28, 36], "evals": 5000, "unique": 592, "invalid": 333, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "GA", "seed": 29, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 3612, "invalid": 1754, "first_hit": 1701, "sec": 1.0}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 13, "best": 141.91641377720427, "open": [7, 9, 14, 28, 36], "evals": 5000, "unique": 339, "invalid": 197, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 12, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 378, "invalid": 192, "first_hit": 589, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 11, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 603, "invalid": 416, "first_hit": 431, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 14, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 588, "invalid": 271, "first_hit": 540, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 15, "best": 141.91641377720427, "open": [7, 9, 14, 28, 36], "evals": 5000, "unique": 423, "invalid": 246, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 16, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 429, "invalid": 247, "first_hit": 182, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 17, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 270, "invalid": 81, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 18, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 488, "invalid": 255, "first_hit": 323, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 19, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 488, "invalid": 263, "first_hit": 381, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 20, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 832, "invalid": 671, "first_hit": 1805, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 21, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 694, "invalid": 400, "first_hit": 480, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 22, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 422, "invalid": 305, "first_hit": 203, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 23, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 539, "invalid": 257, "first_hit": 333, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 25, "best": 151.5136185440651, "open": [7, 14, 32, 35, 37], "evals": 5000, "unique": 250, "invalid": 62, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 24, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 288, "invalid": 87, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 28, "best": 152.61950786386694, "open": [7, 14, 35, 36, 37], "evals": 5000, "unique": 203, "invalid": 70, "first_hit": null, "sec": 0.1}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 26, "best": 141.91641377720427, "open": [7, 9, 14, 28, 36], "evals": 5000, "unique": 609, "invalid": 442, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 29, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 450, "invalid": 141, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "PSO", "seed": 27, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 674, "invalid": 347, "first_hit": 974, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 0, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1450, "invalid": 817, "first_hit": 1599, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 2, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1640, "invalid": 923, "first_hit": 1644, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 3, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1082, "invalid": 600, "first_hit": 972, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 1, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1638, "invalid": 1094, "first_hit": 1591, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 4, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1369, "invalid": 882, "first_hit": 1358, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 5, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1426, "invalid": 844, "first_hit": 1546, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 8, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1187, "invalid": 731, "first_hit": 1284, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 7, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1550, "invalid": 818, "first_hit": 1551, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 6, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1641, "invalid": 870, "first_hit": 1824, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 10, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1293, "invalid": 760, "first_hit": 1427, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 11, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1124, "invalid": 618, "first_hit": 1145, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 9, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1338, "invalid": 641, "first_hit": 785, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 12, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1645, "invalid": 920, "first_hit": 1700, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 13, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1344, "invalid": 795, "first_hit": 941, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 15, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 875, "invalid": 382, "first_hit": 1018, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 14, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1565, "invalid": 899, "first_hit": 1635, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 16, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1622, "invalid": 1053, "first_hit": 1570, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 17, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1279, "invalid": 747, "first_hit": 689, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 20, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1450, "invalid": 944, "first_hit": 1343, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 18, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1399, "invalid": 778, "first_hit": 1477, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 19, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1677, "invalid": 947, "first_hit": 1933, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 21, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 821, "invalid": 414, "first_hit": 1043, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 22, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 996, "invalid": 604, "first_hit": 1074, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 25, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1747, "invalid": 1102, "first_hit": 1632, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 23, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1338, "invalid": 785, "first_hit": 1282, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 24, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1366, "invalid": 747, "first_hit": 1216, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 27, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1451, "invalid": 830, "first_hit": 1522, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 28, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1290, "invalid": 718, "first_hit": 1085, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 26, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1833, "invalid": 1175, "first_hit": 1891, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "DE", "seed": 29, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1306, "invalid": 637, "first_hit": 1446, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 0, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1692, "invalid": 891, "first_hit": 1310, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 1, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1494, "invalid": 854, "first_hit": 1073, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 2, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1484, "invalid": 1000, "first_hit": 1383, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 3, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1675, "invalid": 960, "first_hit": 966, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 4, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 924, "invalid": 1127, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 6, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1480, "invalid": 856, "first_hit": 985, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 5, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1507, "invalid": 851, "first_hit": 890, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 7, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1838, "invalid": 991, "first_hit": 1373, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 8, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1331, "invalid": 736, "first_hit": 660, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 9, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1512, "invalid": 927, "first_hit": 1076, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 10, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1421, "invalid": 918, "first_hit": 1030, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 12, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1530, "invalid": 940, "first_hit": 301, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 11, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1461, "invalid": 1001, "first_hit": 1176, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 13, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1410, "invalid": 822, "first_hit": 1309, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 14, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1791, "invalid": 1042, "first_hit": 1262, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 15, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1574, "invalid": 929, "first_hit": 1318, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 16, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1555, "invalid": 1089, "first_hit": 966, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 17, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1679, "invalid": 977, "first_hit": 904, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 18, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1487, "invalid": 940, "first_hit": 1147, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 20, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1636, "invalid": 1127, "first_hit": 1050, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 21, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1253, "invalid": 823, "first_hit": 1066, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 19, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1420, "invalid": 849, "first_hit": 1103, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 22, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1581, "invalid": 964, "first_hit": 949, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 23, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1329, "invalid": 1000, "first_hit": 956, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 24, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1488, "invalid": 886, "first_hit": 1023, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 26, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1330, "invalid": 830, "first_hit": 1361, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 25, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1968, "invalid": 1169, "first_hit": 1069, "sec": 1.1}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 27, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1598, "invalid": 980, "first_hit": 964, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 28, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1426, "invalid": 770, "first_hit": 1097, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 2, "best": 148.36589192607008, "open": [6, 8, 9, 32, 37], "evals": 5000, "unique": 1384, "invalid": 1335, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "SHADE", "seed": 29, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1245, "invalid": 694, "first_hit": 987, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 0, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2475, "invalid": 1341, "first_hit": 2095, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 1, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2428, "invalid": 1232, "first_hit": 2362, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 3, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2309, "invalid": 1398, "first_hit": 1545, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 4, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2581, "invalid": 1339, "first_hit": 2998, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 6, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2484, "invalid": 1309, "first_hit": 2036, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 5, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2368, "invalid": 1284, "first_hit": 3172, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 7, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2454, "invalid": 1306, "first_hit": 2267, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 8, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2604, "invalid": 1219, "first_hit": 2392, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 10, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2340, "invalid": 1340, "first_hit": 2901, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 9, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2293, "invalid": 1188, "first_hit": 3268, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 11, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2955, "invalid": 1791, "first_hit": 2029, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 12, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2378, "invalid": 1327, "first_hit": 3040, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 13, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2479, "invalid": 1380, "first_hit": 3296, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 14, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2314, "invalid": 1191, "first_hit": 2561, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 15, "best": 142.1653732164761, "open": [7, 9, 14, 36, 37], "evals": 5000, "unique": 2337, "invalid": 1138, "first_hit": null, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 17, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2301, "invalid": 1296, "first_hit": 3034, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 16, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2447, "invalid": 1253, "first_hit": 1188, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 18, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2358, "invalid": 1331, "first_hit": 2018, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 19, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2352, "invalid": 1092, "first_hit": 2305, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 21, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2433, "invalid": 1189, "first_hit": 2821, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 20, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2544, "invalid": 1366, "first_hit": 2595, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 22, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2353, "invalid": 1270, "first_hit": 2783, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 23, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2280, "invalid": 1297, "first_hit": 3151, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 26, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2436, "invalid": 1306, "first_hit": 1972, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 24, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2370, "invalid": 1255, "first_hit": 2661, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 25, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2489, "invalid": 1286, "first_hit": 1904, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 27, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2299, "invalid": 1335, "first_hit": 1965, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 0, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1865, "invalid": 1763, "first_hit": 4590, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 28, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2363, "invalid": 1333, "first_hit": 2898, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GWO", "seed": 29, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2502, "invalid": 1392, "first_hit": 2773, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 1, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1549, "invalid": 1556, "first_hit": 1884, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 2, "best": 146.51345555115537, "open": [7, 10, 14, 17, 28], "evals": 5000, "unique": 1538, "invalid": 1464, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 3, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1473, "invalid": 1429, "first_hit": 351, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 4, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1688, "invalid": 1480, "first_hit": 2954, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 5, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1622, "invalid": 1536, "first_hit": 3856, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 6, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1716, "invalid": 1398, "first_hit": null, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 8, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 1356, "invalid": 1313, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 9, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1485, "invalid": 1329, "first_hit": 1618, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 7, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1586, "invalid": 1469, "first_hit": 3206, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 10, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1455, "invalid": 1365, "first_hit": 4280, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 11, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1823, "invalid": 1607, "first_hit": null, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 13, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1717, "invalid": 1706, "first_hit": 2906, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 12, "best": 142.75887935318383, "open": [7, 11, 32, 34, 37], "evals": 5000, "unique": 1688, "invalid": 1516, "first_hit": null, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 14, "best": 143.29739401786352, "open": [7, 9, 14, 27, 32], "evals": 5000, "unique": 1643, "invalid": 1460, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 15, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1841, "invalid": 1705, "first_hit": 3078, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 16, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1770, "invalid": 1617, "first_hit": null, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 17, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1851, "invalid": 1654, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 19, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1146, "invalid": 1113, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 18, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1679, "invalid": 1571, "first_hit": 1947, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 20, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 1104, "invalid": 1146, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 21, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1550, "invalid": 1408, "first_hit": 2538, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 23, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1694, "invalid": 1647, "first_hit": 3359, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 24, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1874, "invalid": 1751, "first_hit": 4225, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 22, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1946, "invalid": 1740, "first_hit": null, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 25, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 1472, "invalid": 1503, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 27, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 1433, "invalid": 1377, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 26, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1619, "invalid": 1864, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 29, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1267, "invalid": 1178, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 1, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1330, "invalid": 1354, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "GTO", "seed": 28, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1916, "invalid": 1644, "first_hit": 1883, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 0, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 1343, "invalid": 1323, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 2, "best": 146.49236317550756, "open": [11, 27, 32, 33, 34], "evals": 5000, "unique": 1145, "invalid": 1205, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 3, "best": 147.84399347662736, "open": [7, 9, 13, 17, 28], "evals": 5000, "unique": 1273, "invalid": 1205, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 4, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1813, "invalid": 1728, "first_hit": 3988, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 5, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1809, "invalid": 1682, "first_hit": 1645, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 6, "best": 144.57809668449713, "open": [9, 14, 28, 32, 33], "evals": 5000, "unique": 2155, "invalid": 1842, "first_hit": null, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 7, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1365, "invalid": 1308, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 8, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 1480, "invalid": 1361, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 9, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1577, "invalid": 1567, "first_hit": 1900, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 10, "best": 141.20424926369503, "open": [7, 11, 14, 32, 37], "evals": 5000, "unique": 1557, "invalid": 1490, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 11, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1745, "invalid": 1698, "first_hit": 2117, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 12, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1407, "invalid": 1424, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 13, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1567, "invalid": 1634, "first_hit": 1489, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 14, "best": 151.5136185440651, "open": [7, 14, 32, 35, 37], "evals": 5000, "unique": 1597, "invalid": 1501, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 15, "best": 146.28922157485798, "open": [7, 9, 14, 17, 28], "evals": 5000, "unique": 1973, "invalid": 1751, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 17, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1245, "invalid": 1417, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 16, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1870, "invalid": 1671, "first_hit": 3384, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 18, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1476, "invalid": 1496, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 19, "best": 143.29739401786352, "open": [7, 9, 14, 27, 32], "evals": 5000, "unique": 1215, "invalid": 1549, "first_hit": null, "sec": 0.2}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 20, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1229, "invalid": 1316, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 22, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1297, "invalid": 1395, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 21, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1620, "invalid": 1556, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 23, "best": 139.9781686450157, "open": [7, 9, 14, 28, 32], "evals": 5000, "unique": 1173, "invalid": 1237, "first_hit": null, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 24, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1110, "invalid": 1212, "first_hit": 2342, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 25, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1597, "invalid": 1640, "first_hit": 4503, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 26, "best": 146.51345555115537, "open": [7, 10, 14, 17, 28], "evals": 5000, "unique": 1466, "invalid": 1621, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 27, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1474, "invalid": 1376, "first_hit": 1026, "sec": 0.3}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 28, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 1453, "invalid": 1442, "first_hit": 1033, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "IGTOA", "seed": 29, "best": 143.71106780078367, "open": [11, 28, 32, 33, 34], "evals": 5000, "unique": 1636, "invalid": 1615, "first_hit": null, "sec": 0.4}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 0, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2196, "invalid": 1859, "first_hit": 193, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 1, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2259, "invalid": 1814, "first_hit": 232, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 3, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2059, "invalid": 1815, "first_hit": 122, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 2, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2417, "invalid": 2056, "first_hit": 284, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 5, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2061, "invalid": 1753, "first_hit": 343, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 4, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2209, "invalid": 1745, "first_hit": 121, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 6, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2196, "invalid": 1799, "first_hit": 187, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 8, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2300, "invalid": 2033, "first_hit": 105, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 7, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2053, "invalid": 1821, "first_hit": 62, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 9, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2047, "invalid": 1771, "first_hit": 251, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 10, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2281, "invalid": 1701, "first_hit": 235, "sec": 0.7}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 11, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2154, "invalid": 1884, "first_hit": 300, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 12, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2347, "invalid": 2018, "first_hit": 257, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 13, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2268, "invalid": 1920, "first_hit": 167, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 14, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2242, "invalid": 2009, "first_hit": 113, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 15, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2382, "invalid": 2102, "first_hit": 83, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 16, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2462, "invalid": 1918, "first_hit": 175, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 17, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2127, "invalid": 1748, "first_hit": 176, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 18, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2103, "invalid": 1887, "first_hit": 198, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 20, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2144, "invalid": 1886, "first_hit": 86, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 19, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2192, "invalid": 1922, "first_hit": 125, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 21, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2297, "invalid": 2078, "first_hit": 251, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 22, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2153, "invalid": 1787, "first_hit": 45, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 23, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2291, "invalid": 2028, "first_hit": 283, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 24, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2258, "invalid": 1925, "first_hit": 421, "sec": 0.8}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 25, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2326, "invalid": 1993, "first_hit": 217, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 26, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2284, "invalid": 1904, "first_hit": 126, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 27, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2283, "invalid": 1816, "first_hit": 188, "sec": 0.6}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 29, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2152, "invalid": 1891, "first_hit": 215, "sec": 0.5}
+{"budget": 5000, "feeder": "33", "alg": "LLS", "seed": 28, "best": 139.5513472083337, "open": [7, 9, 14, 32, 37], "evals": 5000, "unique": 2237, "invalid": 1766, "first_hit": 274, "sec": 0.7}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 0, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 9939, "invalid": 4005, "first_hit": 1160, "sec": 4.6}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 1, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9717, "invalid": 3982, "first_hit": 479, "sec": 4.7}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 2, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 10131, "invalid": 4017, "first_hit": 1855, "sec": 4.5}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 3, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 9745, "invalid": 3886, "first_hit": 886, "sec": 5.0}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 5, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9741, "invalid": 3877, "first_hit": 1173, "sec": 5.1}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 6, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9461, "invalid": 3844, "first_hit": 1206, "sec": 5.2}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 4, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 10339, "invalid": 4084, "first_hit": 1485, "sec": 5.6}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 7, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 10207, "invalid": 3933, "first_hit": 1745, "sec": 5.1}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 8, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 9816, "invalid": 3914, "first_hit": 1214, "sec": 4.8}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 9, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 9859, "invalid": 3909, "first_hit": 330, "sec": 5.4}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 10, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 9890, "invalid": 3964, "first_hit": 2194, "sec": 5.4}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 11, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 9927, "invalid": 3887, "first_hit": 2411, "sec": 5.1}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 12, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9722, "invalid": 3893, "first_hit": 929, "sec": 5.2}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 14, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9855, "invalid": 3925, "first_hit": 648, "sec": 4.8}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 13, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 9889, "invalid": 3767, "first_hit": 704, "sec": 5.1}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 15, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 10019, "invalid": 3887, "first_hit": 2630, "sec": 5.5}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 16, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 10063, "invalid": 3822, "first_hit": 1513, "sec": 4.5}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 18, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 9256, "invalid": 3770, "first_hit": 620, "sec": 4.3}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 17, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 9944, "invalid": 3842, "first_hit": 2693, "sec": 4.8}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 19, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 10142, "invalid": 4136, "first_hit": 655, "sec": 4.4}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 20, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 10060, "invalid": 4049, "first_hit": 1104, "sec": 4.9}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 21, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 10063, "invalid": 3788, "first_hit": 4217, "sec": 5.0}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 22, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 9986, "invalid": 3906, "first_hit": 1097, "sec": 5.3}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 23, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9779, "invalid": 4013, "first_hit": 812, "sec": 5.2}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 24, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 9905, "invalid": 3843, "first_hit": 1804, "sec": 4.8}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 25, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 9578, "invalid": 3870, "first_hit": 2345, "sec": 4.4}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 26, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9499, "invalid": 3767, "first_hit": 1342, "sec": 4.7}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 27, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 10054, "invalid": 3886, "first_hit": 2825, "sec": 4.8}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 0, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 846, "invalid": 1174, "first_hit": null, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 1, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 1155, "invalid": 533, "first_hit": 1468, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 2, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 1395, "invalid": 1237, "first_hit": null, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 3, "best": 105.313472226225, "open": [10, 14, 57, 61, 70], "evals": 15000, "unique": 844, "invalid": 789, "first_hit": null, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 4, "best": 105.58587804384301, "open": [10, 12, 13, 56, 61], "evals": 15000, "unique": 820, "invalid": 796, "first_hit": null, "sec": 0.3}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 5, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 572, "invalid": 218, "first_hit": 186, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 7, "best": 117.53301048186198, "open": [13, 55, 61, 69, 71], "evals": 15000, "unique": 321, "invalid": 173, "first_hit": null, "sec": 0.3}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 6, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 1774, "invalid": 739, "first_hit": 2124, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 8, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 1148, "invalid": 2186, "first_hit": null, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 9, "best": 105.313472226225, "open": [10, 14, 57, 61, 70], "evals": 15000, "unique": 1108, "invalid": 656, "first_hit": null, "sec": 0.6}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 10, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 687, "invalid": 205, "first_hit": 337, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 11, "best": 112.66289267532137, "open": [10, 17, 56, 61, 71], "evals": 15000, "unique": 860, "invalid": 125, "first_hit": null, "sec": 0.6}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 12, "best": 105.313472226225, "open": [10, 14, 57, 61, 70], "evals": 15000, "unique": 1093, "invalid": 783, "first_hit": null, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 13, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 765, "invalid": 1825, "first_hit": null, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 14, "best": 112.66289267532137, "open": [10, 17, 56, 61, 71], "evals": 15000, "unique": 691, "invalid": 93, "first_hit": null, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 29, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 10041, "invalid": 4020, "first_hit": 2372, "sec": 4.7}
+{"budget": 15000, "feeder": "69", "alg": "GA", "seed": 28, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 9834, "invalid": 3808, "first_hit": 1193, "sec": 5.1}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 17, "best": 99.94704598737246, "open": [12, 13, 58, 61, 69], "evals": 15000, "unique": 655, "invalid": 1123, "first_hit": null, "sec": 0.3}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 15, "best": 112.66289267532137, "open": [10, 17, 56, 61, 71], "evals": 15000, "unique": 628, "invalid": 129, "first_hit": null, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 16, "best": 112.66289267532137, "open": [10, 17, 57, 61, 71], "evals": 15000, "unique": 687, "invalid": 121, "first_hit": null, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 21, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 444, "invalid": 92, "first_hit": 284, "sec": 0.3}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 18, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 1054, "invalid": 463, "first_hit": 805, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 20, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 1175, "invalid": 1033, "first_hit": null, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 19, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 909, "invalid": 207, "first_hit": 1436, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 22, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 591, "invalid": 149, "first_hit": 338, "sec": 0.3}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 23, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 1003, "invalid": 1157, "first_hit": null, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 24, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 798, "invalid": 242, "first_hit": 754, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 26, "best": 116.84131282077001, "open": [17, 55, 61, 69, 71], "evals": 15000, "unique": 515, "invalid": 170, "first_hit": null, "sec": 0.3}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 25, "best": 112.66289267532137, "open": [10, 17, 57, 61, 71], "evals": 15000, "unique": 784, "invalid": 181, "first_hit": null, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 27, "best": 112.66289267532137, "open": [10, 17, 57, 61, 71], "evals": 15000, "unique": 654, "invalid": 91, "first_hit": null, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 28, "best": 112.66289267532137, "open": [10, 17, 56, 61, 71], "evals": 15000, "unique": 773, "invalid": 108, "first_hit": null, "sec": 0.5}
+{"budget": 15000, "feeder": "69", "alg": "PSO", "seed": 29, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 628, "invalid": 212, "first_hit": 189, "sec": 0.4}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 0, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 1734, "invalid": 1230, "first_hit": 1521, "sec": 1.0}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 1, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 1879, "invalid": 1666, "first_hit": null, "sec": 1.0}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 2, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 2087, "invalid": 1372, "first_hit": 2086, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 3, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 2136, "invalid": 1407, "first_hit": 2235, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 4, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 1737, "invalid": 1404, "first_hit": 1547, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 5, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 1596, "invalid": 1333, "first_hit": 1318, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 7, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 1647, "invalid": 1254, "first_hit": 1567, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 6, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 2385, "invalid": 1551, "first_hit": 1975, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 8, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 1605, "invalid": 1750, "first_hit": null, "sec": 0.8}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 9, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 1866, "invalid": 1134, "first_hit": 1856, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 10, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 1802, "invalid": 1209, "first_hit": 1546, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 12, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 1946, "invalid": 1194, "first_hit": 2109, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 11, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 2565, "invalid": 1491, "first_hit": 2514, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 13, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 2138, "invalid": 1383, "first_hit": 2256, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 14, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 1652, "invalid": 1296, "first_hit": 1600, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 16, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 1999, "invalid": 2030, "first_hit": null, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 15, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 1958, "invalid": 1245, "first_hit": 1805, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 17, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 2459, "invalid": 1705, "first_hit": 2427, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 19, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 1819, "invalid": 1790, "first_hit": null, "sec": 1.0}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 18, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 2136, "invalid": 1421, "first_hit": 1939, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 20, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 2022, "invalid": 1380, "first_hit": 1723, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 21, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 1981, "invalid": 1351, "first_hit": 2118, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 22, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 2151, "invalid": 1441, "first_hit": 2404, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 24, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 1680, "invalid": 1836, "first_hit": null, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 23, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 2229, "invalid": 1337, "first_hit": 2495, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 25, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 1588, "invalid": 938, "first_hit": 1817, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 26, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 1875, "invalid": 1375, "first_hit": 1895, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 28, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 1771, "invalid": 1121, "first_hit": 2055, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 27, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 1832, "invalid": 1247, "first_hit": 1198, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "DE", "seed": 29, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 1802, "invalid": 1122, "first_hit": 1904, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 0, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 3300, "invalid": 3074, "first_hit": 1453, "sec": 2.0}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 2, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 2750, "invalid": 4626, "first_hit": null, "sec": 1.7}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 1, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 3865, "invalid": 3454, "first_hit": 636, "sec": 2.3}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 3, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 2458, "invalid": 5539, "first_hit": null, "sec": 1.6}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 4, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 3235, "invalid": 3012, "first_hit": 994, "sec": 2.0}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 5, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 2955, "invalid": 2005, "first_hit": 1442, "sec": 2.2}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 6, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 4023, "invalid": 3998, "first_hit": 1419, "sec": 2.4}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 7, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 3643, "invalid": 2951, "first_hit": 1233, "sec": 2.3}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 8, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 2657, "invalid": 1551, "first_hit": 1493, "sec": 2.2}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 9, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 3199, "invalid": 2269, "first_hit": 1885, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 10, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 3118, "invalid": 2513, "first_hit": 1771, "sec": 2.0}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 11, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 3856, "invalid": 3540, "first_hit": 1407, "sec": 2.7}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 12, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 2914, "invalid": 2360, "first_hit": 1260, "sec": 2.1}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 13, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 3622, "invalid": 3203, "first_hit": 1512, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 14, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 3616, "invalid": 3172, "first_hit": 2398, "sec": 2.4}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 16, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 3089, "invalid": 2629, "first_hit": 1405, "sec": 2.3}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 15, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 3390, "invalid": 2917, "first_hit": 1307, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 17, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 4297, "invalid": 4171, "first_hit": 1636, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 18, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 3500, "invalid": 2366, "first_hit": 2167, "sec": 2.6}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 20, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 2354, "invalid": 1684, "first_hit": 1219, "sec": 1.9}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 19, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 2897, "invalid": 1964, "first_hit": 1713, "sec": 2.3}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 21, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 2722, "invalid": 2528, "first_hit": 1445, "sec": 2.3}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 22, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 4274, "invalid": 4393, "first_hit": 1632, "sec": 2.6}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 24, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 3275, "invalid": 2875, "first_hit": 1235, "sec": 2.4}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 23, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 4253, "invalid": 3212, "first_hit": 1436, "sec": 2.8}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 26, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 2984, "invalid": 2112, "first_hit": 1737, "sec": 2.4}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 25, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 4018, "invalid": 3725, "first_hit": 1204, "sec": 2.7}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 27, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 3087, "invalid": 2291, "first_hit": 1411, "sec": 2.8}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 28, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 3270, "invalid": 2206, "first_hit": 1382, "sec": 3.2}
+{"budget": 15000, "feeder": "69", "alg": "SHADE", "seed": 29, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 2765, "invalid": 1796, "first_hit": 1381, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 0, "best": 105.12017079564265, "open": [12, 13, 52, 62, 69], "evals": 15000, "unique": 5831, "invalid": 3821, "first_hit": null, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 1, "best": 104.6414766195303, "open": [12, 53, 62, 69, 70], "evals": 15000, "unique": 6934, "invalid": 4243, "first_hit": null, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 3, "best": 100.97433433528008, "open": [12, 13, 56, 63, 69], "evals": 15000, "unique": 5808, "invalid": 4015, "first_hit": null, "sec": 2.2}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 2, "best": 100.97433433528008, "open": [12, 13, 56, 62, 69], "evals": 15000, "unique": 6599, "invalid": 3984, "first_hit": null, "sec": 3.4}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 4, "best": 100.97433433528008, "open": [12, 13, 55, 62, 69], "evals": 15000, "unique": 6237, "invalid": 3971, "first_hit": null, "sec": 3.1}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 6, "best": 132.68390726299, "open": [4, 10, 12, 13, 61], "evals": 15000, "unique": 3429, "invalid": 7652, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 5, "best": 102.72559946543915, "open": [12, 13, 54, 63, 69], "evals": 15000, "unique": 7551, "invalid": 3975, "first_hit": null, "sec": 3.6}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 8, "best": 113.35755660278532, "open": [10, 13, 56, 61, 71], "evals": 15000, "unique": 6054, "invalid": 4304, "first_hit": null, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 7, "best": 100.68276211240277, "open": [14, 56, 62, 69, 70], "evals": 15000, "unique": 8227, "invalid": 4194, "first_hit": null, "sec": 3.8}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 9, "best": 99.94704598737246, "open": [12, 13, 56, 61, 69], "evals": 15000, "unique": 7026, "invalid": 5960, "first_hit": null, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 10, "best": 108.28593617199172, "open": [9, 12, 13, 54, 61], "evals": 15000, "unique": 6084, "invalid": 4031, "first_hit": null, "sec": 2.7}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 11, "best": 99.94704598737246, "open": [12, 13, 56, 61, 69], "evals": 15000, "unique": 6732, "invalid": 4544, "first_hit": null, "sec": 2.4}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 13, "best": 99.94704598737246, "open": [12, 13, 57, 61, 69], "evals": 15000, "unique": 5855, "invalid": 3706, "first_hit": null, "sec": 2.7}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 12, "best": 99.94704598737246, "open": [12, 13, 57, 61, 69], "evals": 15000, "unique": 6870, "invalid": 4305, "first_hit": null, "sec": 3.1}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 15, "best": 103.62796227799022, "open": [12, 13, 53, 61, 69], "evals": 15000, "unique": 6538, "invalid": 4636, "first_hit": null, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 14, "best": 103.76226760958099, "open": [12, 14, 53, 61, 69], "evals": 15000, "unique": 7332, "invalid": 4552, "first_hit": null, "sec": 3.4}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 16, "best": 99.94704598737246, "open": [12, 13, 55, 61, 69], "evals": 15000, "unique": 5925, "invalid": 3828, "first_hit": null, "sec": 2.7}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 17, "best": 100.68276211240277, "open": [14, 58, 63, 69, 70], "evals": 15000, "unique": 8121, "invalid": 3898, "first_hit": null, "sec": 3.9}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 19, "best": 99.94704598737246, "open": [12, 13, 56, 61, 69], "evals": 15000, "unique": 6069, "invalid": 3896, "first_hit": null, "sec": 2.4}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 18, "best": 107.58677982696808, "open": [10, 12, 14, 54, 61], "evals": 15000, "unique": 7937, "invalid": 4267, "first_hit": null, "sec": 3.6}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 20, "best": 99.94704598737246, "open": [12, 13, 56, 61, 69], "evals": 15000, "unique": 7139, "invalid": 5480, "first_hit": null, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 21, "best": 100.97433433528008, "open": [12, 13, 57, 63, 69], "evals": 15000, "unique": 6144, "invalid": 4201, "first_hit": null, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 22, "best": 100.97433433528008, "open": [12, 13, 55, 63, 69], "evals": 15000, "unique": 6550, "invalid": 4371, "first_hit": null, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 23, "best": 99.94704598737246, "open": [12, 13, 55, 61, 69], "evals": 15000, "unique": 6748, "invalid": 4167, "first_hit": null, "sec": 3.0}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 24, "best": 101.64771640128829, "open": [12, 13, 54, 61, 69], "evals": 15000, "unique": 6938, "invalid": 4224, "first_hit": null, "sec": 3.1}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 25, "best": 105.58587804384301, "open": [10, 12, 13, 56, 61], "evals": 15000, "unique": 6136, "invalid": 4178, "first_hit": null, "sec": 2.7}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 26, "best": 109.94787732702268, "open": [11, 13, 58, 63, 69], "evals": 15000, "unique": 5963, "invalid": 3968, "first_hit": null, "sec": 2.3}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 0, "best": 102.36240788255469, "open": [12, 18, 56, 61, 69], "evals": 15000, "unique": 3813, "invalid": 3591, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 27, "best": 106.75034034668192, "open": [13, 18, 57, 63, 69], "evals": 15000, "unique": 7115, "invalid": 4233, "first_hit": null, "sec": 2.8}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 28, "best": 99.94704598737246, "open": [12, 13, 56, 61, 69], "evals": 15000, "unique": 6775, "invalid": 6498, "first_hit": null, "sec": 2.5}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 1, "best": 112.66289267532137, "open": [10, 17, 57, 61, 71], "evals": 15000, "unique": 3919, "invalid": 3351, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GWO", "seed": 29, "best": 100.97433433528008, "open": [12, 13, 57, 63, 69], "evals": 15000, "unique": 6645, "invalid": 4081, "first_hit": null, "sec": 3.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 2, "best": 106.70149946663135, "open": [10, 13, 18, 55, 61], "evals": 15000, "unique": 3633, "invalid": 3720, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 3, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 4221, "invalid": 4212, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 4, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 3719, "invalid": 4575, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 5, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 3754, "invalid": 4502, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 6, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 4376, "invalid": 3956, "first_hit": 3792, "sec": 1.8}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 7, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 4123, "invalid": 3907, "first_hit": 3736, "sec": 1.5}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 8, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 3989, "invalid": 3621, "first_hit": 4570, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 9, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 3976, "invalid": 3881, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 10, "best": 106.70149946663135, "open": [10, 13, 18, 56, 61], "evals": 15000, "unique": 3314, "invalid": 3359, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 11, "best": 100.68276211240277, "open": [14, 56, 63, 69, 70], "evals": 15000, "unique": 4305, "invalid": 3927, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 12, "best": 112.71368989575285, "open": [10, 19, 56, 61, 71], "evals": 15000, "unique": 3799, "invalid": 3416, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 13, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 4072, "invalid": 4171, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 14, "best": 106.70149946663135, "open": [10, 13, 18, 56, 61], "evals": 15000, "unique": 3582, "invalid": 3664, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 15, "best": 102.33747759390234, "open": [12, 20, 55, 61, 69], "evals": 15000, "unique": 4099, "invalid": 3842, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 16, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 4235, "invalid": 3719, "first_hit": 3685, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 17, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 3875, "invalid": 3939, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 18, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 4432, "invalid": 5039, "first_hit": null, "sec": 1.5}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 20, "best": 116.78699350374842, "open": [13, 18, 41, 55, 61], "evals": 15000, "unique": 3053, "invalid": 3482, "first_hit": null, "sec": 1.0}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 19, "best": 101.10014429442074, "open": [12, 14, 55, 63, 69], "evals": 15000, "unique": 3774, "invalid": 3455, "first_hit": null, "sec": 1.5}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 21, "best": 106.70149946663135, "open": [10, 13, 18, 55, 61], "evals": 15000, "unique": 3651, "invalid": 4254, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 22, "best": 104.06307884017022, "open": [12, 18, 54, 61, 69], "evals": 15000, "unique": 3285, "invalid": 3471, "first_hit": null, "sec": 1.0}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 23, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 3998, "invalid": 4025, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 26, "best": 116.78699350374842, "open": [13, 18, 41, 55, 61], "evals": 15000, "unique": 3244, "invalid": 3337, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 25, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 4019, "invalid": 3835, "first_hit": 2015, "sec": 1.5}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 24, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 4613, "invalid": 4030, "first_hit": 8297, "sec": 2.0}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 27, "best": 105.313472226225, "open": [10, 14, 58, 61, 70], "evals": 15000, "unique": 3974, "invalid": 3899, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 28, "best": 100.68276211240277, "open": [14, 57, 63, 69, 70], "evals": 15000, "unique": 3919, "invalid": 3848, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "GTO", "seed": 29, "best": 100.68276211240277, "open": [14, 55, 63, 69, 70], "evals": 15000, "unique": 3569, "invalid": 3346, "first_hit": null, "sec": 1.0}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 0, "best": 106.70149946663135, "open": [10, 13, 18, 55, 61], "evals": 15000, "unique": 3195, "invalid": 3360, "first_hit": null, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 1, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 3588, "invalid": 4820, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 2, "best": 116.84131282077001, "open": [17, 56, 61, 69, 71], "evals": 15000, "unique": 3318, "invalid": 3224, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 4, "best": 112.98168614520546, "open": [10, 19, 57, 62, 71], "evals": 15000, "unique": 3550, "invalid": 3687, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 3, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 4638, "invalid": 4734, "first_hit": 4444, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 5, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 3713, "invalid": 4027, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 6, "best": 105.313472226225, "open": [10, 14, 57, 61, 70], "evals": 15000, "unique": 4066, "invalid": 4478, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 7, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 4172, "invalid": 4125, "first_hit": 1886, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 8, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 4052, "invalid": 4713, "first_hit": 4823, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 10, "best": 102.33747759390234, "open": [12, 20, 55, 61, 69], "evals": 15000, "unique": 3492, "invalid": 3471, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 9, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 3722, "invalid": 3816, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 11, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 3559, "invalid": 5213, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 12, "best": 100.68276211240277, "open": [14, 58, 63, 69, 70], "evals": 15000, "unique": 3745, "invalid": 3773, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 14, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 3619, "invalid": 4347, "first_hit": 5845, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 13, "best": 112.66289267532137, "open": [10, 17, 57, 61, 71], "evals": 15000, "unique": 3212, "invalid": 3029, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 16, "best": 106.70149946663135, "open": [10, 13, 18, 55, 61], "evals": 15000, "unique": 3472, "invalid": 3575, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 15, "best": 112.66289267532137, "open": [10, 17, 58, 61, 71], "evals": 15000, "unique": 4069, "invalid": 3834, "first_hit": null, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 17, "best": 105.313472226225, "open": [10, 14, 57, 61, 70], "evals": 15000, "unique": 3408, "invalid": 3441, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 18, "best": 105.313472226225, "open": [10, 14, 57, 61, 70], "evals": 15000, "unique": 4373, "invalid": 5619, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 20, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 3801, "invalid": 3778, "first_hit": 55, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 19, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 4238, "invalid": 4943, "first_hit": 7341, "sec": 1.4}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 21, "best": 105.313472226225, "open": [10, 14, 57, 61, 70], "evals": 15000, "unique": 3814, "invalid": 3806, "first_hit": null, "sec": 1.2}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 22, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 3967, "invalid": 3547, "first_hit": 3491, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 24, "best": 105.99384695964861, "open": [10, 14, 55, 63, 70], "evals": 15000, "unique": 3002, "invalid": 3848, "first_hit": null, "sec": 0.9}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 23, "best": 112.90992966964816, "open": [10, 17, 56, 63, 71], "evals": 15000, "unique": 3137, "invalid": 3444, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 25, "best": 106.70149946663135, "open": [10, 13, 18, 56, 61], "evals": 15000, "unique": 3694, "invalid": 3760, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 26, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 3488, "invalid": 5319, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 27, "best": 105.313472226225, "open": [10, 14, 56, 61, 70], "evals": 15000, "unique": 3433, "invalid": 3824, "first_hit": null, "sec": 1.1}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 28, "best": 105.99384695964861, "open": [10, 14, 58, 63, 70], "evals": 15000, "unique": 4363, "invalid": 4194, "first_hit": null, "sec": 1.6}
+{"budget": 15000, "feeder": "69", "alg": "IGTOA", "seed": 29, "best": 105.313472226225, "open": [10, 14, 55, 61, 70], "evals": 15000, "unique": 3882, "invalid": 3978, "first_hit": null, "sec": 1.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 1, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 6814, "invalid": 4545, "first_hit": 406, "sec": 3.0}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 0, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 6960, "invalid": 4310, "first_hit": 117, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 2, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 7059, "invalid": 4566, "first_hit": 485, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 3, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 7468, "invalid": 4941, "first_hit": 173, "sec": 3.2}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 4, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 7276, "invalid": 4945, "first_hit": 278, "sec": 3.0}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 5, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 6771, "invalid": 4373, "first_hit": 241, "sec": 3.1}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 6, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 7054, "invalid": 4862, "first_hit": 278, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 7, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 7295, "invalid": 4844, "first_hit": 274, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 8, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 7371, "invalid": 4838, "first_hit": 279, "sec": 3.1}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 9, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 7271, "invalid": 4682, "first_hit": 289, "sec": 3.4}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 10, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 7063, "invalid": 4666, "first_hit": 159, "sec": 3.0}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 11, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 6896, "invalid": 4214, "first_hit": 175, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 12, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 7091, "invalid": 4598, "first_hit": 298, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 13, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 7506, "invalid": 4961, "first_hit": 273, "sec": 3.2}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 14, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 6762, "invalid": 4508, "first_hit": 268, "sec": 3.2}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 15, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 6871, "invalid": 4383, "first_hit": 144, "sec": 3.1}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 16, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 7150, "invalid": 4707, "first_hit": 180, "sec": 3.2}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 17, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 7164, "invalid": 4744, "first_hit": 182, "sec": 2.8}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 18, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 7212, "invalid": 4829, "first_hit": 170, "sec": 3.0}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 19, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 7328, "invalid": 4551, "first_hit": 119, "sec": 3.4}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 21, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 6724, "invalid": 4311, "first_hit": 395, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 20, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 7014, "invalid": 4575, "first_hit": 255, "sec": 3.2}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 22, "best": 99.61894064276876, "open": [14, 58, 61, 69, 70], "evals": 15000, "unique": 7150, "invalid": 4513, "first_hit": 288, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 23, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 7059, "invalid": 4537, "first_hit": 137, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 24, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 7032, "invalid": 4490, "first_hit": 181, "sec": 3.1}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 25, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 7300, "invalid": 4515, "first_hit": 182, "sec": 3.3}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 26, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 6569, "invalid": 4268, "first_hit": 206, "sec": 2.9}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 27, "best": 99.61894064276876, "open": [14, 55, 61, 69, 70], "evals": 15000, "unique": 7059, "invalid": 4553, "first_hit": 154, "sec": 3.2}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 28, "best": 99.61894064276876, "open": [14, 57, 61, 69, 70], "evals": 15000, "unique": 7120, "invalid": 4815, "first_hit": 112, "sec": 3.5}
+{"budget": 15000, "feeder": "69", "alg": "LLS", "seed": 29, "best": 99.61894064276876, "open": [14, 56, 61, 69, 70], "evals": 15000, "unique": 7481, "invalid": 5143, "first_hit": 384, "sec": 3.2}
